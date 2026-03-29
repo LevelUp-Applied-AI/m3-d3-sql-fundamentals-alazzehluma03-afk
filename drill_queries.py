@@ -68,13 +68,7 @@ def salary_rank_by_department(db_path: str) -> List[Tuple[str, str, float, int]]
     conn.close()
     return result
 if __name__ == "__main__":
-    db = "drill.db"
-    
-    print("=== Task 1: Top Departments ===")
-    print(top_departments(db))
-    
-    print("\n=== Task 2: Employees with Projects ===")
-    print(employees_with_projects(db))
-    
-    print("\n=== Task 3: Salary Rank by Department ===")
-    print(salary_rank_by_department(db))
+    db_path = "drill.db"
+    print("Task 1:", top_departments(db_path))
+    print("Task 2:", employees_with_projects(db_path))
+    print("Task 3:", salary_rank_by_department(db_path))
